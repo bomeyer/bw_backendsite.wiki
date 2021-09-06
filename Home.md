@@ -10,7 +10,7 @@ editor's experience and let editors add pages and content on their own.
 
 Create a page tree or use an external site (a wiki, maybe?).
 
-Set Backendsite as rhe start module to greet your users with your portal page:
+Set Backendsite as the start module to greet your users with your portal page:
 
 ![Module under user menu](https://github.com/bomeyer/bw_backendsite/blob/master/Documentation/Images/UserManual/user-bw_backendsite.png?raw=true)
 
@@ -24,6 +24,8 @@ You can have each module added to all standard module categories, e.g. 'user', '
 
 Point the language files to your own copies to adjust menu name, tooltip text and description.
 
+Starting from version 1.2 the extension uses Fluid templates. Customize the rendering to add a title, buttons or shortcuts in the control bar.
+
 Change the path to an icon file (SVG preferred) to better guide your users.
 
-You may then override this setting with userTS like so: `plugin.tx_bwbackendsite.pageID` for the first module or `plugin.tx_bwbackendseite.module2.pageID`.
+You may then override this setting with userTS like so: `plugin.tx_bwbackendsite.pageID` for the first module or `plugin.tx_bwbackendseite.module2.pageID` for the second and so on.
